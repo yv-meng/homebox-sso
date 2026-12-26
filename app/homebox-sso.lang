@@ -1,0 +1,181 @@
+[zh-cn]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: HomeBox 的 TOS 认证网关、访问审计与 webhook 事件入口；把物品/位置/标签/维护/附件/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: HomeBox 的 TOS 认证网关、访问审计与 webhook 事件入口；把物品/位置/标签/维护/附件/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: HomeBox 的 TOS 认证网关、访问审计与 webhook 事件入口；把物品/位置/标签/维护/附件/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: HomeBox 的 TOS 认证网关、访问审计与 webhook 事件入口；把物品/位置/标签/维护/附件/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "HomeBox Inventory Hub"
+auth = "Awa"
+descript = "HomeBox Inventory Hub: TOS-authenticated gateway, access audit and webhook event bridge for HomeBox. Normalizes item, location, label, maintenance, attachment, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/homebox-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
