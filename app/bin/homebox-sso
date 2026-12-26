@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/homebox-sso/bin/gateway_server.py --app homebox-sso --adapter homebox
